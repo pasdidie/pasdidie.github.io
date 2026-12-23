@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adam Naoui · Développeur créatif</title>
+<meta name="description" content="Portfolio d'Adam Naoui. Jeux, sites et outils web3, de l'idée à la mise en ligne.">
+<meta property="og:title" content="Adam Naoui · Développeur créatif">
+<meta property="og:description" content="Jeux, sites et outils web3, de l'idée à la mise en ligne.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pasdidie.github.io/">
+<meta property="og:image" content="https://pasdidie.github.io/assets/img/og.jpg">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0b'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-style='italic' font-size='34' text-anchor='middle' fill='%23c8f560'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<div class="loader" aria-hidden="true">
+  <div class="loader__name"><span>Adam</span> <em>Naoui</em></div>
+  <div class="loader__count"><span id="count">0</span></div>
+  <div class="loader__bar"><i></i></div>
+</div>
+<div class="curtain" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="nav">
+  <a class="nav__logo magnetic" href="#top" aria-label="Adam Naoui">A<em>N</em></a>
+  <nav class="nav__links" aria-label="Navigation">
+    <a href="#about" data-en="About">À propos</a>
+    <a href="#games" data-en="Games">Jeux</a>
+    <a href="#sites">Sites</a>
+    <a href="#lab">Lab</a>
+    <a href="#path" data-en="Journey">Parcours</a>
+    <a href="#skills">Skills</a>
+  </nav>
+  <div class="nav__right">
+    <button class="lang" type="button" aria-label="Changer de langue / Switch language"><span data-l="fr">FR</span><i></i><span data-l="en">EN</span></button>
+    <a class="btn btn--sm magnetic" href="#contact"><span data-en="Contact">Contact</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <canvas class="hero__bg" aria-hidden="true"></canvas>
+  <div class="hero__top">
+    <span class="tag"><i class="dot"></i><span data-en="Available for projects">Disponible pour des projets</span></span>
+    <span class="mono">Paris · 48.85° N, 2.35° E</span>
+  </div>
+  <h1 class="hero__title" aria-label="Adam Naoui">
+    <span class="line"><span class="chars">Adam</span></span>
+    <span class="line line--serif"><span class="chars">Naoui</span></span>
+  </h1>
+  <div class="hero__bottom">
+    <p class="hero__lead" data-split data-en="Creative developer. Games, websites and web3 tools, from idea to launch.">Développeur créatif. Jeux, sites et outils web3, de l'idée à la mise en ligne.</p>
+    <div class="hero__meta">
+      <span class="mono" data-en="Economics &amp; Finance student<br>Paris II Panthéon-Assas">Étudiant en économie et finance<br>Paris II Panthéon-Assas</span>
+      <a class="scroll magnetic" href="#about" aria-label="Scroll"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 4v16m0 0-6-6m6 6 6-6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>TypeScript</span><b>✦</b><span><em>Next.js</em></span><b>✦</b><span>Python</span><b>✦</b><span><em>Solidity</em></span><b>✦</b><span>Rust</span><b>✦</b><span><em>SwiftUI</em></span><b>✦</b><span>Three.js</span><b>✦</b><span><em>GSAP</em></span><b>✦</b><span>AI agents</span><b>✦</b>
+    <span>TypeScript</span><b>✦</b><span><em>Next.js</em></span><b>✦</b><span>Python</span><b>✦</b><span><em>Solidity</em></span><b>✦</b><span>Rust</span><b>✦</b><span><em>SwiftUI</em></span><b>✦</b><span>Three.js</span><b>✦</b><span><em>GSAP</em></span><b>✦</b><span>AI agents</span><b>✦</b>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about section" id="about">
+  <div class="section__head">
+    <span class="idx">01</span>
+    <span class="mono" data-en="About">À propos</span>
+  </div>
+  <div class="about__grid">
+    <figure class="about__photo media" data-reveal="clip">
+      <img src="assets/img/adam.webp" alt="Adam Naoui" width="640" height="640" loading="lazy">
+      <figcaption class="mono">Adam Naoui · Paris</figcaption>
+    </figure>
+    <div class="about__text">
+      <h2 class="h-xl" data-split data-en="I build things that <em>ship</em>. Slot games, online stores, onchain tools, Mac apps.">Je construis des choses qui <em>sortent</em>. Machines à sous, boutiques en ligne, outils onchain, apps Mac.</h2>
+      <div class="about__cols">
+        <p data-reveal data-en="Self-taught on the code side, trained in economics and finance at Paris II Panthéon-Assas. I like projects where product, design and numbers meet.">Autodidacte côté code, formé en économie et finance à Paris II Panthéon-Assas. J'aime les projets où produit, design et chiffres se rencontrent.</p>
+        <p data-reveal data-en="I founded GAMBDIDIE, a slot studio publishing on Stake Engine, and I deliver websites for independent brands. I work with AI agents every day to move fast without cutting corners.">J'ai fondé GAMBDIDIE, un studio de machines à sous publié sur Stake Engine, et je livre des sites pour des marques indépendantes. Je travaille au quotidien avec des agents IA pour aller vite sans bâcler.</p>
+      </div>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat" data-reveal><b data-count="8">8</b><span data-en="slot machines designed">machines à sous conçues</span></div>
+    <div class="stat" data-reveal><b data-count="6">6</b><span data-en="client websites online">sites clients en ligne</span></div>
+    <div class="stat" data-reveal><b data-count="27">27</b><span data-en="GitHub repositories">dépôts GitHub</span></div>
+    <div class="stat" data-reveal><b data-count="3">3</b><span data-en="blockchains: Solana, Ethereum, Base">blockchains : Solana, Ethereum, Base</span></div>
+  </div>
+</section>
+
+<!-- GAMES -->
+<section class="games" id="games">
+  <div class="games__pin">
+    <div class="games__head">
+      <div class="section__head">
+        <span class="idx">02</span>
+        <span class="mono" data-en="Games · GAMBDIDIE studio">Jeux · Studio GAMBDIDIE</span>
+      </div>
+      <h2 class="h-xxl" data-split data-en="Slots with <em>character</em>.">Des slots avec du <em>caractère</em>.</h2>
+      <p class="games__sub" data-reveal data-en="Maths, art direction, animation and sound. Each machine built end to end for Stake Engine.">Maths, direction artistique, animation et son. Chaque machine construite de bout en bout pour Stake Engine.</p>
+      <a class="link magnetic" href="https://gambdidie.vercel.app" target="_blank" rel="noopener" data-reveal><span data-en="Visit the studio">Voir le studio</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg></a>
+    </div>
+    <div class="games__track">
+      <article class="game" data-cursor="01">
+        <div class="game__img"><img src="assets/img/slot-foxfire-bazaar.webp" alt="Foxfire Bazaar" loading="lazy" class="contain"></div>
+        <div class="game__info"><span class="badge" data-en="Approved on Stake Engine">Approuvé sur Stake Engine</span><h3>Foxfire Bazaar</h3><p data-en="Yokai night market. 6x5 pay anywhere, valued pearls, three bonus nights.">Marché nocturne de yokai. 6x5 pay anywhere, perles à valeurs, trois nuits bonus.</p><span class="mono">HTML · WebGL shader</span></div>
+      </article>
+      <article class="game" data-cursor="02">
+        <div class="game__img"><img src="assets/img/slot-calaca-serenata.webp" alt="Calaca Serenata" loading="lazy"></div>
+        <div class="game__info"><h3>Calaca Serenata</h3><p data-en="Day of the Dead with a mariachi skeleton. 6x5 tumble, candles, El Grito bonus.">Fête des morts et calaca mariachi. 6x5 tumble, bougies, bonus El Grito.</p><span class="mono">PIXI · Python math</span></div>
+      </article>
+      <article class="game" data-cursor="03">
+        <div class="game__img"><img src="assets/img/slot-glowmaw.webp" alt="Glowmaw" loading="lazy"></div>
+        <div class="game__info"><h3>Glowmaw</h3><p data-en="Deep sea anglerfish. 6x5 tumble with a hand rigged mascot.">Baudroie des abysses. 6x5 tumble avec une mascotte riggée à la main.</p><span class="mono">PIXI · Python math</span></div>
+      </article>
+      <article class="game" data-cursor="04">
+        <div class="game__img"><img src="assets/img/slot-krampuslauf.webp" alt="Krampuslauf" loading="lazy"></div>
+        <div class="game__info"><h3>Krampuslauf</h3><p data-en="Alpine winter tale. 5x4 lines and a Bell Run hold and win.">Conte d'hiver alpin. 5x4 à lignes et Bell Run en hold and win.</p><span class="mono">PIXI · Python math</span></div>
+      </article>
+      <article class="game" data-cursor="05">
+        <div class="game__img"><img src="assets/img/slot-wyrmgold.webp" alt="Wyrmgold" loading="lazy"></div>
+        <div class="game__info"><h3>Wyrmgold</h3><p data-en="A dragon on its hoard. 6x5 tumble with an animated puppet.">Un dragon sur son trésor. 6x5 tumble avec marionnette animée.</p><span class="mono">PIXI · Python math</span></div>
+      </article>
+      <article class="game" data-cursor="06">
+        <div class="game__img"><img src="assets/img/slot-slapstick.webp" alt="Slapstick" loading="lazy"></div>
+        <div class="game__info"><h3>Slapstick</h3><p data-en="Silent film in black and white. 3x3 with Monsieur Pip on stage.">Cinéma muet en noir et blanc. 3x3 avec Monsieur Pip en scène.</p><span class="mono">PIXI · Python math</span></div>
+      </article>
+      <article class="game" data-cursor="07">
+        <div class="game__img"><img src="assets/img/slot-azure-anvil.webp" alt="Azure Anvil" loading="lazy"></div>
+        <div class="game__info"><h3>Azure Anvil</h3><p data-en="Dwarven forge and blue flames. Three bonus tiers.">Forge naine et flammes bleues. Trois niveaux de bonus.</p><span class="mono">PIXI · Python math</span></div>
+      </article>
+      <article class="game" data-cursor="08">
+        <div class="game__img"><img src="assets/img/slot-gamball.webp" alt="Gamball" loading="lazy" class="contain"></div>
+        <div class="game__info"><h3>Gamball</h3><p data-en="Football and scatters. The very first one, 6x5.">Football et scatters. La toute première, en 6x5.</p><span class="mono">PIXI · Python math</span></div>
+      </article>
+      <div class="games__end"><span class="mono" data-en="And two more in the works">Et deux autres en préparation</span><b>Astralume<br><em>Jolly Nougat</em></b></div>
+    </div>
+  </div>
+</section>
+
+<!-- SITES -->
+<section class="sites section" id="sites">
+  <div class="section__head">
+    <span class="idx">03</span>
+    <span class="mono" data-en="Client websites">Sites clients</span>
+  </div>
+  <h2 class="h-xxl" data-split data-en="Websites that <em>sell</em>.">Des sites qui <em>vendent</em>.</h2>
+  <div class="sites__grid">
+    <a class="site" href="https://www.byshirel.com" target="_blank" rel="noopener" data-cursor="↗">
+      <div class="site__frame media" data-reveal="clip"><img src="assets/shots/shirel.webp" alt="Shirel Bellaiche" loading="lazy"></div>
+      <div class="site__meta"><h3>Shirel Bellaiche</h3><span class="mono" data-en="Jewellery store · Stripe">Boutique de bijoux · Stripe</span></div>
+      <p data-en="Designer jewellery store with checkout, customer accounts and back office.">E-shop d'une créatrice de bijoux avec paiement, comptes clients et back office.</p>
+    </a>
+    <a class="site" href="https://ledressingdornella.com" target="_blank" rel="noopener" data-cursor="↗">
+      <div class="site__frame media" data-reveal="clip"><img src="assets/shots/ornella.webp" alt="Le Dressing d'Ornella" loading="lazy"></div>
+      <div class="site__meta"><h3>Le Dressing d'Ornella</h3><span class="mono" data-en="Fashion store · Next.js, Neon">Boutique mode · Next.js, Neon</span></div>
+      <p data-en="Premium fashion store with customer accounts and a seller area.">Boutique de mode haut de gamme avec comptes clients et espace vendeuse.</p>
+    </a>
+    <a class="site" href="https://bigshot-coffee.vercel.app" target="_blank" rel="noopener" data-cursor="↗">
+      <div class="site__frame media" data-reveal="clip"><img src="assets/shots/bigshot.webp" alt="Big Shot Coffee" loading="lazy"></div>
+      <div class="site__meta"><h3>Big Shot Coffee</h3><span class="mono" data-en="Coffee shop · Paris 1">Coffee shop · Paris 1er</span></div>
+      <p data-en="Three pages, vintage American wood and Live Sessions.">Trois pages, bois vintage américain et Live Sessions.</p>
+    </a>
+    <a class="site" href="https://lousheli.vercel.app" target="_blank" rel="noopener" data-cursor="↗">
+      <div class="site__frame media" data-reveal="clip"><img src="assets/shots/lousheli.webp" alt="LouSheli Paris" loading="lazy"></div>
+      <div class="site__meta"><h3>LouSheli Paris</h3><span class="mono" data-en="Unique pieces · FR / EN">Pièces uniques · FR / EN</span></div>
+      <p data-en="Private collection of unique fashion pieces, built for headless Shopify.">Collection privée de pièces uniques, pensée pour Shopify headless.</p>
+    </a>
+    <a class="site" href="https://nail-studio-ten-psi.vercel.app" target="_blank" rel="noopener" data-cursor="↗">
+      <div class="site__frame media" data-reveal="clip"><img src="assets/shots/olsy.webp" alt="OLSY" loading="lazy"></div>
+      <div class="site__meta"><h3>OLSY</h3><span class="mono" data-en="Nail salon · Joinville">Salon d'ongles · Joinville</span></div>
+      <p data-en="Three site moods to switch live and a loyalty card.">Trois ambiances de site à changer en direct et une carte de fidélité.</p>
+    </a>
+    <a class="site" href="https://umut-mobile-cash.vercel.app" target="_blank" rel="noopener" data-cursor="↗">
+      <div class="site__frame media" data-reveal="clip"><img src="assets/shots/umut.webp" alt="Umut Mobile Cash" loading="lazy"></div>
+      <div class="site__meta"><h3>Umut Mobile Cash</h3><span class="mono" data-en="Phone shop · Fontenay">Boutique mobile · Fontenay</span></div>
+      <p data-en="Repair, sale and cash buyback with instant estimate.">Réparation, vente et rachat cash avec estimation immédiate.</p>
+    </a>
+  </div>
+</section>
+
+<!-- LAB -->
+<section class="lab section" id="lab">
+  <div class="section__head">
+    <span class="idx">04</span>
+    <span class="mono" data-en="Lab · web3, apps and tools">Lab · web3, apps et outils</span>
+  </div>
+  <div class="lab__top">
+    <h2 class="h-xxl" data-split data-en="The <em>rest</em> of the workshop.">Le <em>reste</em> de l'atelier.</h2>
+    <div class="filters" role="tablist">
+      <button class="is-on" data-filter="all" type="button" data-en="All">Tout</button>
+      <button data-filter="web3" type="button">Web3</button>
+      <button data-filter="app" type="button" data-en="Apps &amp; tools">Apps et outils</button>
+    </div>
+  </div>
+  <ul class="rows">
+    <li class="row" data-cat="web3"><span class="row__n mono">01</span><h3>Solasters</h3><p data-en="Monster collecting game on Solana with real time PvP arena.">Jeu de collection de monstres sur Solana avec arène PvP temps réel.</p><span class="row__tags mono">Next.js · Phaser · Colyseus · Anchor</span><span class="row__y mono">2026</span></li>
+    <li class="row" data-cat="web3"><span class="row__n mono">02</span><h3>The Sherwood Charter</h3><p data-en="Outlaws NFT collection: contracts, metadata and mint site.">Collection NFT Outlaws : contrats, métadonnées et site de mint.</p><span class="row__tags mono">Solidity · Next.js</span><span class="row__y mono">2026</span></li>
+    <li class="row" data-cat="web3"><span class="row__n mono">03</span><h3>SeaSignal</h3><p data-en="ERC-8257 tool on Base giving AI agents NFT market signals.">Outil ERC-8257 sur Base qui donne aux agents IA des signaux de marché NFT.</p><span class="row__tags mono">TypeScript · OpenSea API · Vercel</span><span class="row__y mono">2026</span></li>
+    <li class="row" data-cat="web3"><span class="row__n mono">04</span><h3>Vibe Clash</h3><p data-en="Turn based NFT battle game built for the GVC Vibeathon hackathon.">Jeu de combat NFT au tour par tour, créé pour le hackathon GVC Vibeathon.</p><span class="row__tags mono">Next.js · wagmi · Colyseus</span><span class="row__y mono">2026</span></li>
+    <li class="row" data-cat="web3"><span class="row__n mono">05</span><h3>NFTPulse</h3><p data-en="Website and app to follow the NFT market.">Site et application de suivi du marché NFT.</p><span class="row__tags mono">Next.js · Tailwind</span><span class="row__y mono">2026</span></li>
+    <li class="row" data-cat="web3"><a href="https://github.com/pasdidie/polymarket-tracker" target="_blank" rel="noopener" aria-label="Polymarket Tracker on GitHub"></a><span class="row__n mono">06</span><h3>Polymarket Tracker</h3><p data-en="Wallet tracker: positions, trades and PnL.">Suivi de wallets : positions, trades et PnL.</p><span class="row__tags mono">TypeScript · open source</span><span class="row__y mono">2026 ↗</span></li>
+    <li class="row" data-cat="web3"><a href="https://github.com/pasdidie/pumpvision" target="_blank" rel="noopener" aria-label="PumpVision on GitHub"></a><span class="row__n mono">07</span><h3>PumpVision</h3><p data-en="AI token analysis for Pump.fun to spot rugs early.">Analyse de tokens Pump.fun par IA pour repérer les rugs.</p><span class="row__tags mono">TypeScript · open source</span><span class="row__y mono">2026 ↗</span></li>
+    <li class="row" data-cat="app"><a href="https://colibri-ashy.vercel.app" target="_blank" rel="noopener" aria-label="Colibri"></a><span class="row__n mono">08</span><h3>Colibri</h3><p data-en="Multi carrier parcel tracking with an iOS feel.">Suivi de colis multi transporteurs, interface façon iOS.</p><span class="row__tags mono">Next.js · Motion · Leaflet</span><span class="row__y mono">2026 ↗</span></li>
+    <li class="row" data-cat="app"><span class="row__n mono">09</span><h3>Tempo</h3><p data-en="Native Mac planner: calendar, tasks, reminders, natural language input.">Agenda natif pour Mac : calendrier, tâches, rappels, saisie en langage naturel.</p><span class="row__tags mono">Swift · SwiftUI</span><span class="row__y mono">2026</span></li>
+    <li class="row" data-cat="app"><span class="row__n mono">10</span><h3>Claude Meter</h3><p data-en="Menu bar app tracking AI usage and running coding sessions.">App de barre de menus qui suit la consommation IA et les sessions de code en cours.</p><span class="row__tags mono">Swift · SwiftUI</span><span class="row__y mono">2026</span></li>
+    <li class="row" data-cat="app"><span class="row__n mono">11</span><h3>Aster Trading Bot</h3><p data-en="Automated trading bot for perpetual markets.">Bot de trading automatisé sur marchés perpétuels.</p><span class="row__tags mono">Python</span><span class="row__y mono">2026</span></li>
+    <li class="row" data-cat="app"><span class="row__n mono">12</span><h3 data-en="Dring, websites for tradespeople">Dring, sites pour artisans</h3><p data-en="Web agency run by a team of orchestrated AI agents.">Agence web pilotée par une équipe d'agents IA orchestrés.</p><span class="row__tags mono">Claude Code · multi agents</span><span class="row__y mono">2026</span></li>
+  </ul>
+</section>
+
+<!-- PATH -->
+<section class="path section" id="path">
+  <div class="section__head">
+    <span class="idx">05</span>
+    <span class="mono" data-en="Journey">Parcours</span>
+  </div>
+  <h2 class="h-xxl" data-split data-en="Experience and <em>education</em>.">Expérience et <em>formation</em>.</h2>
+  <div class="path__cols">
+    <div class="tl">
+      <h3 class="tl__title mono" data-en="Experience">Expérience</h3>
+      <div class="tl__line"><i></i></div>
+      <article class="tl__item" data-reveal>
+        <span class="tl__date mono" data-en="2025 to today">2025 à aujourd'hui</span>
+        <h4 data-en="Independent developer, founder of GAMBDIDIE">Développeur indépendant, fondateur de GAMBDIDIE</h4>
+        <p data-en="Slot machines for Stake Engine, e-commerce and showcase sites for independent brands, web3 tools and Mac apps.">Machines à sous pour Stake Engine, sites e-commerce et vitrines pour des marques indépendantes, outils web3 et apps Mac.</p>
+      </article>
+      <article class="tl__item" data-reveal>
+        <span class="tl__date mono" data-en="Feb. 2025 to today">Fév. 2025 à aujourd'hui</span>
+        <h4 data-en="Market analyst, Research &amp; Dealflow · Nexus">Analyste marchés, Research &amp; Dealflow · Nexus</h4>
+        <p data-en="Daily watch on markets, crypto and AI. Project analysis: model, tokenomics, liquidity, risks. ICO and IPO coverage.">Veille quotidienne marchés, crypto et IA. Analyse de projets : modèle, tokenomics, liquidité, risques. Couverture ICO et IPO.</p>
+      </article>
+      <article class="tl__item" data-reveal>
+        <span class="tl__date mono" data-en="Summer 2024">Été 2024</span>
+        <h4 data-en="Sales associate · Citadium">Vendeur polyvalent · Citadium</h4>
+        <p data-en="Advice and sales in a high traffic store. Reliability, pace, teamwork.">Conseil et vente en magasin à fort flux. Fiabilité, rythme, esprit d'équipe.</p>
+      </article>
+      <article class="tl__item" data-reveal>
+        <span class="tl__date mono">2020 · 2023</span>
+        <h4 data-en="Opportunity analyst · ERROR France">Analyste opportunités · ERROR France</h4>
+        <p data-en="Real time tracking of limited releases and structured alerts for a community of 300 to 400 members.">Suivi en temps réel des sorties limitées et alertes structurées pour une communauté de 300 à 400 membres.</p>
+      </article>
+    </div>
+    <div class="tl">
+      <h3 class="tl__title mono" data-en="Education">Formation</h3>
+      <div class="tl__line"><i></i></div>
+      <article class="tl__item" data-reveal>
+        <span class="tl__date mono" data-en="2023 to today">2023 à aujourd'hui</span>
+        <h4 data-en="Bachelor in Economics &amp; Management">Licence Économie et Gestion</h4>
+        <p data-en="Money &amp; Finance track, third year. Université Paris II Panthéon-Assas.">Parcours Monnaie et Finance, L3. Université Paris II Panthéon-Assas.</p>
+      </article>
+      <article class="tl__item" data-reveal>
+        <span class="tl__date mono">2020 · 2023</span>
+        <h4 data-en="General Baccalauréat">Baccalauréat général</h4>
+        <p data-en="Majors in Economics and Mathematics. Lycée Édouard Branly, Nogent-sur-Marne.">Spécialités SES et Mathématiques. Lycée Édouard Branly, Nogent-sur-Marne.</p>
+      </article>
+      <article class="tl__item" data-reveal>
+        <span class="tl__date mono" data-en="Ongoing">En continu</span>
+        <h4 data-en="Self-taught in code">Autodidacte en code</h4>
+        <p data-en="Learned by shipping: every project above was a course.">Appris en livrant : chaque projet ci-dessus a été un cours.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills section" id="skills">
+  <div class="section__head">
+    <span class="idx">06</span>
+    <span class="mono">Skills</span>
+  </div>
+  <h2 class="h-xxl" data-split data-en="The <em>toolbox</em>.">La boîte à <em>outils</em>.</h2>
+  <div class="skills__grid">
+    <div class="skill" data-reveal><h3 data-en="Languages">Langages</h3><ul><li>TypeScript</li><li>JavaScript</li><li>Python</li><li>Solidity</li><li>Rust</li><li>Swift</li><li>HTML / CSS</li></ul></div>
+    <div class="skill" data-reveal><h3>Front</h3><ul><li>Next.js</li><li>React</li><li>Tailwind CSS</li><li>GSAP</li><li>Motion</li><li>Three.js / R3F</li><li>PIXI</li><li>Phaser</li><li>SwiftUI</li></ul></div>
+    <div class="skill" data-reveal><h3>Back &amp; infra</h3><ul><li>Node.js</li><li>Colyseus</li><li>Postgres / Neon</li><li>Stripe</li><li>Vercel</li><li>GitHub</li></ul></div>
+    <div class="skill" data-reveal><h3>Web3</h3><ul><li>Solana / Anchor</li><li>EVM</li><li>Metaplex Core</li><li>wagmi</li><li>OpenSea API</li><li>Tokenomics</li></ul></div>
+    <div class="skill" data-reveal><h3 data-en="AI &amp; creation">IA et création</h3><ul><li>Claude Code</li><li data-en="Multi agent orchestration">Orchestration multi agents</li><li data-en="Image generation">Génération d'images</li><li>Blender</li><li data-en="Game maths (RTP)">Maths de jeu (RTP)</li></ul></div>
+    <div class="skill" data-reveal><h3 data-en="Finance &amp; languages">Finance et langues</h3><ul><li data-en="Market analysis">Analyse de marchés</li><li>Excel / Sheets</li><li data-en="French, native">Français, natif</li><li data-en="English, professional">Anglais, professionnel</li><li data-en="Arabic, German, Spanish: basics">Arabe, allemand, espagnol : notions</li></ul></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <span class="mono" data-en="07 · Contact">07 · Contact</span>
+  <h2 class="contact__title" data-split data-en="Let's build <em>something</em>.">Construisons <em>quelque chose</em>.</h2>
+  <a class="contact__mail magnetic" href="mailto:adam.naoui.pro@gmail.com" data-cursor="✉"><span>adam.naoui.pro@gmail.com</span></a>
+  <div class="contact__links">
+    <a class="btn magnetic" href="https://www.linkedin.com/in/adam-naoui-pro" target="_blank" rel="noopener"><span>LinkedIn</span></a>
+    <a class="btn magnetic" href="https://github.com/pasdidie" target="_blank" rel="noopener"><span>GitHub</span></a>
+    <button class="btn btn--ghost magnetic" type="button" id="copy"><span data-en="Copy email">Copier l'email</span></button>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <span class="mono">© 2026 Adam Naoui</span>
+  <span class="mono" data-en="Designed and coded in Paris">Conçu et codé à Paris</span>
+  <a class="mono" href="#top" data-en="Back to top ↑">Retour en haut ↑</a>
+</footer>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
