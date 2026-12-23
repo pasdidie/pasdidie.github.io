@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Adam Naoui · Développeur créatif</title>
 <meta name="description" content="Portfolio d'Adam Naoui. Jeux, sites et outils web3, de l'idée à la mise en ligne.">
 <meta property="og:title" content="Adam Naoui · Développeur créatif">
@@ -30,6 +30,23 @@
 <div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
 <div class="progress" aria-hidden="true"><i></i></div>
 
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Menu">
+    <a href="#about" style="--n:0"><span class="mono">01</span><b data-en="About">À propos</b></a>
+    <a href="#education" style="--n:1"><span class="mono">02</span><b data-en="Education">Formation</b></a>
+    <a href="#games" style="--n:2"><span class="mono">03</span><b data-en="Games">Jeux</b></a>
+    <a href="#sites" style="--n:3"><span class="mono">04</span><b data-en="Websites">Sites</b></a>
+    <a href="#lab" style="--n:4"><span class="mono">05</span><b data-en="Lab">Lab</b></a>
+    <a href="#path" style="--n:5"><span class="mono">06</span><b data-en="Experience">Expérience</b></a>
+    <a href="#skills" style="--n:6"><span class="mono">07</span><b data-en="Skills">Skills</b></a>
+    <a href="#contact" style="--n:7"><span class="mono">08</span><b data-en="Contact">Contact</b></a>
+  </nav>
+  <div class="menu__foot">
+    <a href="mailto:adam.naoui.pro@gmail.com">adam.naoui.pro@gmail.com</a>
+    <span><a href="https://www.linkedin.com/in/adam-naoui-pro" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/pasdidie" target="_blank" rel="noopener">GitHub</a></span>
+  </div>
+</div>
+
 <header class="nav">
   <a class="nav__logo magnetic" href="#top" aria-label="Adam Naoui">A<em>N</em></a>
   <nav class="nav__links" aria-label="Navigation">
@@ -43,7 +60,8 @@
   </nav>
   <div class="nav__right">
     <div class="lang" role="group" aria-label="Langue / Language"><i class="lang__pill" aria-hidden="true"></i><button type="button" data-l="en" aria-label="English">EN</button><button type="button" data-l="fr" aria-label="Français">FR</button></div>
-    <a class="btn btn--sm magnetic" href="#contact"><span data-en="Contact">Contact</span></a>
+    <a class="btn btn--sm magnetic nav__cta" href="#contact"><span data-en="Contact">Contact</span></a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
   </div>
 </header>
 
@@ -171,6 +189,7 @@
   <div class="fin__head">
     <h3 class="h-xl" data-split data-en="What I take from it: <em>finance skills</em>.">Ce que j'en retire : des <em>compétences finance</em>.</h3>
   </div>
+  <span class="swipe fin__swipe mono" data-en="Swipe →">Glisser →</span>
   <div class="fin__grid"><article class="fin" data-reveal style="--d:0"><span class="mono">01</span><h4 data-en="Financial markets">Marchés financiers</h4><p data-en="Instruments, how markets work, reading macro and rates.">Instruments, fonctionnement des marchés, lecture macro et taux.</p><span class="fin__src mono">M1 · L3</span></article><article class="fin" data-reveal style="--d:1"><span class="mono">02</span><h4 data-en="Valuation &amp; portfolio">Évaluation et portefeuille</h4><p data-en="Asset pricing models and portfolio management.">Modèles d'évaluation des actifs et gestion de portefeuille.</p><span class="fin__src mono">M1</span></article><article class="fin" data-reveal style="--d:2"><span class="mono">03</span><h4 data-en="Corporate finance">Finance d'entreprise</h4><p data-en="Financial analysis, valuation methods, IFRS standards.">Analyse financière, méthodes d'évaluation, normes IFRS.</p><span class="fin__src mono">M1 · L3</span></article><article class="fin" data-reveal style="--d:3"><span class="mono">04</span><h4 data-en="Sustainable finance &amp; ESG">Finance durable et ESG</h4><p data-en="Extra-financial analysis, SRI, climate and energy economics.">Analyse extra-financière, ISR, économie du climat et des énergies.</p><span class="fin__src mono">M1</span></article><article class="fin" data-reveal style="--d:0"><span class="mono">05</span><h4 data-en="Regulation &amp; compliance">Régulation et conformité</h4><p data-en="Banking and financial regulation, internal control.">Réglementation bancaire et financière, contrôle interne.</p><span class="fin__src mono">M1 · L3</span></article><article class="fin" data-reveal style="--d:1"><span class="mono">06</span><h4 data-en="Macro &amp; international">Macro et international</h4><p data-en="Macroeconomics, international finance, growth and cycles.">Macroéconomie, finance internationale, croissance et cycles.</p><span class="fin__src mono">M1 · L3</span></article><article class="fin" data-reveal style="--d:2"><span class="mono">07</span><h4 data-en="Quantitative">Quantitatif</h4><p data-en="Econometrics, statistics, mathematics applied to finance.">Économétrie, statistique, mathématiques appliquées à la finance.</p><span class="fin__src mono">L3</span></article><article class="fin" data-reveal style="--d:3"><span class="mono">08</span><h4 data-en="Data &amp; tools">Data et outils</h4><p data-en="Python, R, VBA, Excel. Plus everything I code on the side.">Python, R, VBA, Excel. Et tout ce que je code à côté.</p><span class="fin__src mono">M1 · L3</span></article></div>
 </section>
 
@@ -186,6 +205,7 @@
       <p class="games__sub" data-reveal data-en="Maths, art direction, animation and sound. Each machine built end to end for Stake Engine.">Maths, direction artistique, animation et son. Chaque machine construite de bout en bout pour Stake Engine.</p>
       <a class="link magnetic" href="https://gambdidie.vercel.app" target="_blank" rel="noopener" data-reveal><span data-en="Visit the studio">Voir le studio</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg></a>
     </div>
+    <span class="swipe mono" data-en="Swipe →">Glisser →</span>
     <div class="games__track">
       <article class="game" data-cursor="01">
         <div class="game__img"><img src="assets/img/slot-foxfire-bazaar.webp" alt="Foxfire Bazaar" loading="lazy" class="contain"></div>

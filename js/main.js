@@ -12,6 +12,9 @@
     return;
   }
   gsap.registerPlugin(ScrollTrigger);
+  ScrollTrigger.config({ ignoreMobileResize: true });
+  if (matchMedia('(hover:hover)').matches) root.classList.add('hov');
+  const small = () => innerWidth < 900;
 
   /* ---------- text splitting (keeps inline tags) ---------- */
   function split(el) {
@@ -72,6 +75,8 @@
       .to(curtain, { scaleY: 0, duration: 0.6, ease: 'power4.inOut' }, '+=0.05');
   }));
 
+  const nav = $('.nav');
+
   /* ---------- smooth scroll ---------- */
   let lenis = null;
   if (!reduce && typeof Lenis !== 'undefined') {
@@ -84,9 +89,24 @@
     const t = $(a.getAttribute('href'));
     if (!t) return;
     e.preventDefault();
+    if (root.classList.contains('menu-open')) toggleMenu(false);
     if (lenis) lenis.scrollTo(t, { duration: 1.4, easing: (x) => 1 - Math.pow(1 - x, 4) });
     else t.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
   }));
+
+  /* ---------- mobile menu ---------- */
+  const burger = $('.burger'), menu = $('#menu');
+  function toggleMenu(open) {
+    root.classList.toggle('menu-open', open);
+    burger.setAttribute('aria-expanded', open);
+    menu.setAttribute('aria-hidden', !open);
+    document.body.style.overflow = open ? 'hidden' : '';
+    if (lenis) open ? lenis.stop() : lenis.start();
+    if (open) nav.classList.remove('is-hidden');
+  }
+  burger.addEventListener('click', () => toggleMenu(!root.classList.contains('menu-open')));
+  addEventListener('keydown', (e) => { if (e.key === 'Escape') toggleMenu(false); });
+  matchMedia('(min-width: 1101px)').addEventListener('change', (e) => { if (e.matches) toggleMenu(false); });
 
   /* ---------- hero chars ---------- */
   $$('.hero__title .chars').forEach((el) => {
@@ -100,7 +120,7 @@
     tl.to('.hero__title .c', { y: 0, duration: 1.5, stagger: 0.055 })
       .add(() => $('.hero__lead').classList.add('is-in'), 0.5)
       .from('.hero__top > *, .hero__meta > *', { y: 24, opacity: 0, duration: 1.1, stagger: 0.08 }, 0.6)
-      .from('.nav', { yPercent: -120, duration: 1.2 }, 0.5)
+      .add(() => nav.classList.remove('is-hidden'), 0.5)
       .from('.hero__bg', { opacity: 0, duration: 2.4, ease: 'power2.out' }, 0);
   }
   if (reduce) {
@@ -109,6 +129,7 @@
     $('.hero__lead').classList.add('is-in');
   } else {
     if (lenis) lenis.stop();
+    nav.classList.add('is-hidden');
     const c = { v: 0 };
     const count = $('#count');
     gsap.timeline()
@@ -148,7 +169,8 @@
       });
     }
     draw(0);
-    if (!reduce) gsap.ticker.add((t) => { if (on) draw(t); });
+    let f = 0;
+    if (!reduce) gsap.ticker.add((t) => { if (on && (!small() || (f++ & 1))) draw(t); });
   })();
 
   /* ---------- scroll reveals (class driven, survives language swap) ---------- */
@@ -168,11 +190,10 @@
   });
 
   /* progress bar + nav hide */
-  const nav = $('.nav');
   gsap.to('.progress i', { scaleX: 1, ease: 'none', scrollTrigger: { start: 0, end: 'max', scrub: 0.3 } });
   ScrollTrigger.create({
     start: 120, end: 'max',
-    onUpdate: (s) => nav.classList.toggle('is-hidden', s.direction === 1 && s.scroll() > 400),
+    onUpdate: (s) => nav.classList.toggle('is-hidden', innerWidth > 1100 && s.direction === 1 && s.scroll() > 400),
   });
   $$('.nav__links a').forEach((a) => {
     const t = $(a.getAttribute('href')); if (!t) return;
@@ -197,7 +218,7 @@
     });
 
     /* photo parallax */
-    gsap.fromTo('.about__photo', { y: 60 }, { y: -60, ease: 'none', scrollTrigger: { trigger: '.about__grid', start: 'top bottom', end: 'bottom top', scrub: true } });
+    if (!small()) gsap.fromTo('.about__photo', { y: 60 }, { y: -60, ease: 'none', scrollTrigger: { trigger: '.about__grid', start: 'top bottom', end: 'bottom top', scrub: true } });
 
     /* games: pinned horizontal scroll on desktop */
     const mm = gsap.matchMedia();
@@ -214,7 +235,7 @@
     });
 
     /* site screenshots: inner parallax */
-    $$('.site').forEach((s, i) => {
+    if (!small()) $$('.site').forEach((s, i) => {
       gsap.fromTo(s, { y: i % 2 ? 70 : 30 }, { y: i % 2 ? -70 : -30, ease: 'none', scrollTrigger: { trigger: s, start: 'top bottom', end: 'bottom top', scrub: true } });
     });
 
