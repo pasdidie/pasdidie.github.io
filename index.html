@@ -34,14 +34,15 @@
   <a class="nav__logo magnetic" href="#top" aria-label="Adam Naoui">A<em>N</em></a>
   <nav class="nav__links" aria-label="Navigation">
     <a href="#about" data-en="About">À propos</a>
+    <a href="#education" data-en="Education">Formation</a>
     <a href="#games" data-en="Games">Jeux</a>
     <a href="#sites">Sites</a>
     <a href="#lab">Lab</a>
-    <a href="#path" data-en="Journey">Parcours</a>
+    <a href="#path" data-en="Experience">Expérience</a>
     <a href="#skills">Skills</a>
   </nav>
   <div class="nav__right">
-    <button class="lang" type="button" aria-label="Changer de langue / Switch language"><span data-l="fr">FR</span><i></i><span data-l="en">EN</span></button>
+    <div class="lang" role="group" aria-label="Langue / Language"><i class="lang__pill" aria-hidden="true"></i><button type="button" data-l="en" aria-label="English">EN</button><button type="button" data-l="fr" aria-label="Français">FR</button></div>
     <a class="btn btn--sm magnetic" href="#contact"><span data-en="Contact">Contact</span></a>
   </div>
 </header>
@@ -60,7 +61,7 @@
     <span class="line line--serif"><span class="chars">Naoui</span></span>
   </h1>
   <div class="hero__bottom">
-    <p class="hero__lead" data-split data-en="Creative developer. Games, websites and web3 tools, from idea to launch.">Développeur créatif. Jeux, sites et outils web3, de l'idée à la mise en ligne.</p>
+    <p class="hero__lead" data-split data-en="Finance Master's student and creative developer. Games, websites and web3 tools, from idea to launch.">Étudiant en Master de finance et développeur créatif. Jeux, sites et outils web3, de l'idée à la mise en ligne.</p>
     <div class="hero__meta">
       <span class="mono" data-en="MSc student, Finance &amp; Ecological Transition<br>Université Sorbonne Paris Nord">Master Finance et Transition écologique<br>Université Sorbonne Paris Nord</span>
       <a class="scroll magnetic" href="#about" aria-label="Scroll"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 4v16m0 0-6-6m6 6 6-6"/></svg></a>
@@ -103,12 +104,82 @@
   </div>
 </section>
 
+<!-- EDUCATION -->
+<section class="edu section" id="education">
+  <div class="section__head">
+    <span class="idx">02</span>
+    <span class="mono" data-en="Education">Formation</span>
+  </div>
+  <h2 class="h-xxl" data-split data-en="Trained in <em>finance</em>.">Formé à la <em>finance</em>.</h2>
+  <p class="edu__lead" data-reveal data-en="Five years of economics and finance, from the baccalauréat to a Master's on financing the ecological transition. Pick a school to see what I study there.">Cinq ans d'économie et de finance, du bac au Master sur le financement de la transition écologique. Choisis une école pour voir ce que j'y étudie.</p>
+
+  <div class="edu__wrap">
+    <div class="edu__tabs" role="tablist" aria-label="Écoles">
+      <button class="edu__tab is-on" type="button" role="tab" aria-selected="true" data-tab="m1">
+        <span class="lg lg--uspn"><img src="assets/img/logo-uspn.png" alt="Université Sorbonne Paris Nord"></span>
+        <span class="edu__tabtxt"><b data-en="Master's, year 1">Master 1</b><span>Université Sorbonne Paris Nord</span><i class="mono" data-en="2026 · ongoing">2026 · en cours</i></span>
+      </button>
+      <button class="edu__tab" type="button" role="tab" aria-selected="false" data-tab="l3">
+        <span class="lg lg--assas"><img src="assets/img/logo-assas.svg" alt="Université Paris-Panthéon-Assas"></span>
+        <span class="edu__tabtxt"><b data-en="Bachelor's degree">Licence</b><span>Université Paris II Panthéon-Assas</span><i class="mono">2023 · 2026</i></span>
+      </button>
+      <button class="edu__tab" type="button" role="tab" aria-selected="false" data-tab="bac">
+        <span class="lg lg--branly" aria-hidden="true">EB</span>
+        <span class="edu__tabtxt"><b data-en="Baccalauréat">Baccalauréat</b><span>Lycée Édouard Branly</span><i class="mono">2020 · 2023</i></span>
+      </button>
+    </div>
+
+    <div class="edu__panels">
+      <article class="edu__panel is-on" data-panel="m1">
+        <header class="edu__phead">
+          <div class="lg lg--xl lg--uspn" data-a><img src="assets/img/logo-uspn.png" alt="Université Sorbonne Paris Nord"></div>
+          <div data-a>
+            <span class="badge badge--live"><i class="dot"></i><span data-en="Ongoing since Sept. 2026">En cours depuis sept. 2026</span></span>
+            <h3 data-en="Master's in Finance &amp; Ecological Transition">Master Finance et Transition écologique</h3>
+            <p data-en="Finance track, UFR of Economics and Management, Villetaneuse campus. Risk, regulation and reporting applied to climate issues.">Mention Finance, UFR Sciences économiques et gestion, campus de Villetaneuse. Risques, régulation et normalisation face aux enjeux climatiques.</p>
+          </div>
+        </header>
+        <div class="edu__groups"><div class="edu__group" data-a><h4 class="mono" data-en="Finance &amp; markets">Finance et marchés</h4><ul><li data-en="Financial instruments and markets">Instruments et marchés financiers</li><li data-en="Asset pricing and portfolio management I &amp; II">Évaluation des actifs et gestion de portefeuille I et II</li><li data-en="Financial analysis and valuation methods">Analyse financière et méthodes d'évaluation</li></ul></div><div class="edu__group" data-a><h4 class="mono" data-en="Monetary &amp; financial economics">Économie monétaire et financière</h4><ul><li data-en="Macroeconomics and international finance">Macroéconomie et finance internationale</li><li data-en="Digitalisation, fintechs and AI">Digitalisation, fintechs et IA</li><li data-en="Alternative finance, from CSR to SRI">Finance alternative, de la RSE à l'ISR</li></ul></div><div class="edu__group" data-a><h4 class="mono" data-en="Financial regulation">Régulation financière</h4><ul><li data-en="Banking and financial regulation">Réglementation bancaire et financière</li><li data-en="Internal control and compliance">Contrôle interne et conformité</li><li data-en="International financial reporting standards">Normes comptables financières internationales</li></ul></div><div class="edu__group" data-a><h4 class="mono" data-en="Ecological transition &amp; risk">Transition écologique et risques</h4><ul><li data-en="Economics of climate change and ecological transition">Économie du dérèglement climatique et de la transition écologique</li><li data-en="Economics of renewable energy">Économie des énergies renouvelables</li><li data-en="ESG extra-financial analysis">Analyse extra-financière ESG</li><li data-en="Sector regulation and technical standards">Régulation et normes techniques sectorielles</li></ul></div><div class="edu__group" data-a><h4 class="mono" data-en="Methods &amp; languages">Méthodes et langues</h4><ul><li data-en="Introduction to R and Python">Introduction à R et Python</li><li data-en="Excel and VBA">Excel et VBA</li><li data-en="Project management">Gestion de projets</li><li data-en="Economic and financial English, TOEIC">Anglais économique et financier, TOEIC</li></ul></div></div>
+      </article>
+
+      <article class="edu__panel" data-panel="l3">
+        <header class="edu__phead">
+          <div class="lg lg--xl lg--assas" data-a><img src="assets/img/logo-assas.svg" alt="Université Paris-Panthéon-Assas"></div>
+          <div data-a>
+            <span class="badge" data-en="Graduated 2026">Diplômé en 2026</span>
+            <h3 data-en="Bachelor in Economics &amp; Management">Licence Économie et Gestion</h3>
+            <p data-en="Money &amp; Finance track. Third year courses below.">Parcours Monnaie et Finance. Matières de troisième année ci-dessous.</p>
+          </div>
+        </header>
+        <div class="edu__groups"><div class="edu__group" data-a><h4 class="mono" data-en="Finance">Finance</h4><ul><li data-en="Financial markets">Marchés financiers</li><li data-en="Corporate finance">Finance d'entreprise</li><li data-en="Financial institutions and regulation">Institutions financières et réglementation</li><li data-en="International financial economics">Économie financière internationale</li></ul></div><div class="edu__group" data-a><h4 class="mono" data-en="Economics">Économie</h4><ul><li data-en="Microeconomics: risk and time">Microéconomie : risque et temps</li><li data-en="Microeconomics of banking and insurance">Microéconomie de la banque et de l'assurance</li><li data-en="Growth and cycles">Croissance et cycles</li><li data-en="History of economic thought">Histoire de la pensée économique</li></ul></div><div class="edu__group" data-a><h4 class="mono" data-en="Quantitative methods">Méthodes quantitatives</h4><ul><li data-en="Econometrics">Économétrie</li><li data-en="Mathematics">Mathématiques</li><li data-en="Statistics">Statistique</li></ul></div><div class="edu__group" data-a><h4 class="mono" data-en="Computing &amp; languages">Informatique et langues</h4><ul><li data-en="VBA programming">Programmation VBA</li><li data-en="Algorithms and programming">Algorithmique et programmation</li><li data-en="English">Anglais</li></ul></div></div>
+      </article>
+
+      <article class="edu__panel" data-panel="bac">
+        <header class="edu__phead">
+          <div class="lg lg--xl lg--branly" data-a aria-hidden="true">EB</div>
+          <div data-a>
+            <span class="badge" data-en="Obtained 2023">Obtenu en 2023</span>
+            <h3 data-en="General Baccalauréat">Baccalauréat général</h3>
+            <p data-en="Lycée Édouard Branly, Nogent-sur-Marne.">Lycée Édouard Branly, Nogent-sur-Marne.</p>
+          </div>
+        </header>
+        <div class="edu__groups"><div class="edu__group" data-a><h4 class="mono" data-en="Majors">Spécialités</h4><ul><li data-en="Economics and social sciences">Sciences économiques et sociales</li><li data-en="Mathematics">Mathématiques</li></ul></div></div>
+      </article>
+    </div>
+  </div>
+
+  <div class="fin__head">
+    <h3 class="h-xl" data-split data-en="What I take from it: <em>finance skills</em>.">Ce que j'en retire : des <em>compétences finance</em>.</h3>
+  </div>
+  <div class="fin__grid"><article class="fin" data-reveal style="--d:0"><span class="mono">01</span><h4 data-en="Financial markets">Marchés financiers</h4><p data-en="Instruments, how markets work, reading macro and rates.">Instruments, fonctionnement des marchés, lecture macro et taux.</p><span class="fin__src mono">M1 · L3</span></article><article class="fin" data-reveal style="--d:1"><span class="mono">02</span><h4 data-en="Valuation &amp; portfolio">Évaluation et portefeuille</h4><p data-en="Asset pricing models and portfolio management.">Modèles d'évaluation des actifs et gestion de portefeuille.</p><span class="fin__src mono">M1</span></article><article class="fin" data-reveal style="--d:2"><span class="mono">03</span><h4 data-en="Corporate finance">Finance d'entreprise</h4><p data-en="Financial analysis, valuation methods, IFRS standards.">Analyse financière, méthodes d'évaluation, normes IFRS.</p><span class="fin__src mono">M1 · L3</span></article><article class="fin" data-reveal style="--d:3"><span class="mono">04</span><h4 data-en="Sustainable finance &amp; ESG">Finance durable et ESG</h4><p data-en="Extra-financial analysis, SRI, climate and energy economics.">Analyse extra-financière, ISR, économie du climat et des énergies.</p><span class="fin__src mono">M1</span></article><article class="fin" data-reveal style="--d:0"><span class="mono">05</span><h4 data-en="Regulation &amp; compliance">Régulation et conformité</h4><p data-en="Banking and financial regulation, internal control.">Réglementation bancaire et financière, contrôle interne.</p><span class="fin__src mono">M1 · L3</span></article><article class="fin" data-reveal style="--d:1"><span class="mono">06</span><h4 data-en="Macro &amp; international">Macro et international</h4><p data-en="Macroeconomics, international finance, growth and cycles.">Macroéconomie, finance internationale, croissance et cycles.</p><span class="fin__src mono">M1 · L3</span></article><article class="fin" data-reveal style="--d:2"><span class="mono">07</span><h4 data-en="Quantitative">Quantitatif</h4><p data-en="Econometrics, statistics, mathematics applied to finance.">Économétrie, statistique, mathématiques appliquées à la finance.</p><span class="fin__src mono">L3</span></article><article class="fin" data-reveal style="--d:3"><span class="mono">08</span><h4 data-en="Data &amp; tools">Data et outils</h4><p data-en="Python, R, VBA, Excel. Plus everything I code on the side.">Python, R, VBA, Excel. Et tout ce que je code à côté.</p><span class="fin__src mono">M1 · L3</span></article></div>
+</section>
+
 <!-- GAMES -->
 <section class="games" id="games">
   <div class="games__pin">
     <div class="games__head">
       <div class="section__head">
-        <span class="idx">02</span>
+        <span class="idx">03</span>
         <span class="mono" data-en="Games · GAMBDIDIE studio">Jeux · Studio GAMBDIDIE</span>
       </div>
       <h2 class="h-xxl" data-split data-en="Slots with <em>character</em>.">Des slots avec du <em>caractère</em>.</h2>
@@ -156,7 +227,7 @@
 <!-- SITES -->
 <section class="sites section" id="sites">
   <div class="section__head">
-    <span class="idx">03</span>
+    <span class="idx">04</span>
     <span class="mono" data-en="Client websites">Sites clients</span>
   </div>
   <h2 class="h-xxl" data-split data-en="Websites that <em>sell</em>.">Des sites qui <em>vendent</em>.</h2>
@@ -197,7 +268,7 @@
 <!-- LAB -->
 <section class="lab section" id="lab">
   <div class="section__head">
-    <span class="idx">04</span>
+    <span class="idx">05</span>
     <span class="mono" data-en="Lab · web3, apps and tools">Lab · web3, apps et outils</span>
   </div>
   <div class="lab__top">
@@ -227,14 +298,13 @@
 <!-- PATH -->
 <section class="path section" id="path">
   <div class="section__head">
-    <span class="idx">05</span>
-    <span class="mono" data-en="Journey">Parcours</span>
+    <span class="idx">06</span>
+    <span class="mono" data-en="Experience">Expérience</span>
   </div>
-  <h2 class="h-xxl" data-split data-en="Experience and <em>education</em>.">Expérience et <em>formation</em>.</h2>
+  <h2 class="h-xxl" data-split data-en="Hands-on <em>experience</em>.">L'expérience de <em>terrain</em>.</h2>
   <div class="path__cols">
     <div class="tl">
-      <h3 class="tl__title mono" data-en="Experience">Expérience</h3>
-      <div class="tl__line"><i></i></div>
+            <div class="tl__line"><i></i></div>
       <article class="tl__item" data-reveal>
         <span class="tl__date mono" data-en="Oct. 2026 to today">Oct. 2026 à aujourd'hui</span>
         <h4 data-en="Founder · GAMBDIDIE, gaming studio">Fondateur · GAMBDIDIE, studio de jeux</h4>
@@ -256,53 +326,30 @@
         <p data-en="Real time tracking of limited releases and structured alerts for a community of 300 to 400 members.">Suivi en temps réel des sorties limitées et alertes structurées pour une communauté de 300 à 400 membres.</p>
       </article>
     </div>
-    <div class="tl">
-      <h3 class="tl__title mono" data-en="Education">Formation</h3>
-      <div class="tl__line"><i></i></div>
-      <article class="tl__item" data-reveal>
-        <span class="tl__date mono" data-en="Sept. 2026 to today">Sept. 2026 à aujourd'hui</span>
-        <h4 data-en="Master's in Finance &amp; Ecological Transition">Master Finance et Transition écologique</h4>
-        <p data-en="First year. Université Sorbonne Paris Nord.">Première année. Université Sorbonne Paris Nord.</p>
-      </article>
-      <article class="tl__item" data-reveal>
-        <span class="tl__date mono">2023 · 2026</span>
-        <h4 data-en="Bachelor in Economics &amp; Management">Licence Économie et Gestion</h4>
-        <p data-en="Money &amp; Finance track. Université Paris II Panthéon-Assas.">Parcours Monnaie et Finance. Université Paris II Panthéon-Assas.</p>
-      </article>
-      <article class="tl__item" data-reveal>
-        <span class="tl__date mono">2020 · 2023</span>
-        <h4 data-en="General Baccalauréat">Baccalauréat général</h4>
-        <p data-en="Majors in Economics and Mathematics. Lycée Édouard Branly, Nogent-sur-Marne.">Spécialités SES et Mathématiques. Lycée Édouard Branly, Nogent-sur-Marne.</p>
-      </article>
-      <article class="tl__item" data-reveal>
-        <span class="tl__date mono" data-en="Ongoing">En continu</span>
-        <h4 data-en="Self-taught in code">Autodidacte en code</h4>
-        <p data-en="Learned by shipping: every project above was a course.">Appris en livrant : chaque projet ci-dessus a été un cours.</p>
-      </article>
     </div>
-  </div>
 </section>
 
 <!-- SKILLS -->
 <section class="skills section" id="skills">
   <div class="section__head">
-    <span class="idx">06</span>
+    <span class="idx">07</span>
     <span class="mono">Skills</span>
   </div>
   <h2 class="h-xxl" data-split data-en="The <em>toolbox</em>.">La boîte à <em>outils</em>.</h2>
   <div class="skills__grid">
+    <div class="skill skill--wide" data-reveal><h3>Finance</h3><ul><li data-en="Financial markets">Marchés financiers</li><li data-en="Financial analysis">Analyse financière</li><li data-en="Asset valuation">Évaluation d'actifs</li><li data-en="Portfolio management">Gestion de portefeuille</li><li data-en="Corporate finance">Finance d'entreprise</li><li data-en="Macroeconomics">Macroéconomie</li><li data-en="Econometrics">Économétrie</li><li data-en="Risk management">Gestion des risques</li><li data-en="ESG and sustainable finance">ESG et finance durable</li><li data-en="Banking regulation">Réglementation bancaire</li><li>Tokenomics</li><li data-en="Market and project research">Recherche marchés et projets</li><li>Excel / VBA</li><li>R / Python</li></ul></div>
     <div class="skill" data-reveal><h3 data-en="Languages">Langages</h3><ul><li>TypeScript</li><li>JavaScript</li><li>Python</li><li>Solidity</li><li>Rust</li><li>Swift</li><li>HTML / CSS</li></ul></div>
     <div class="skill" data-reveal><h3>Front</h3><ul><li>Next.js</li><li>React</li><li>Tailwind CSS</li><li>GSAP</li><li>Motion</li><li>Three.js / R3F</li><li>PIXI</li><li>Phaser</li><li>SwiftUI</li></ul></div>
     <div class="skill" data-reveal><h3>Back &amp; infra</h3><ul><li>Node.js</li><li>Colyseus</li><li>Postgres / Neon</li><li>Stripe</li><li>Vercel</li><li>GitHub</li></ul></div>
     <div class="skill" data-reveal><h3>Web3</h3><ul><li>Solana / Anchor</li><li>EVM</li><li>Metaplex Core</li><li>wagmi</li><li>OpenSea API</li><li>Tokenomics</li></ul></div>
     <div class="skill" data-reveal><h3 data-en="AI &amp; creation">IA et création</h3><ul><li>Claude Code</li><li data-en="Multi agent orchestration">Orchestration multi agents</li><li data-en="Image generation">Génération d'images</li><li>Blender</li><li data-en="Game maths (RTP)">Maths de jeu (RTP)</li></ul></div>
-    <div class="skill" data-reveal><h3 data-en="Finance &amp; languages">Finance et langues</h3><ul><li data-en="Market analysis">Analyse de marchés</li><li>Excel / Sheets</li><li data-en="French, native">Français, natif</li><li data-en="English, professional">Anglais, professionnel</li><li data-en="Spanish, intermediate">Espagnol, intermédiaire</li><li data-en="German and Arabic, basics">Allemand et arabe, notions</li></ul></div>
+    <div class="skill" data-reveal><h3 data-en="Spoken languages">Langues</h3><ul><li data-en="French, native">Français, natif</li><li data-en="English, professional">Anglais, professionnel</li><li data-en="Spanish, intermediate">Espagnol, intermédiaire</li><li data-en="German and Arabic, basics">Allemand et arabe, notions</li></ul></div>
   </div>
 </section>
 
 <!-- CONTACT -->
 <section class="contact" id="contact">
-  <span class="mono" data-en="07 · Contact">07 · Contact</span>
+  <span class="mono" data-en="08 · Contact">08 · Contact</span>
   <h2 class="contact__title" data-split data-en="Let's build <em>something</em>.">Construisons <em>quelque chose</em>.</h2>
   <a class="contact__mail magnetic" href="mailto:adam.naoui.pro@gmail.com" data-cursor="✉"><span>adam.naoui.pro@gmail.com</span></a>
   <div class="contact__links">

@@ -54,14 +54,15 @@
     });
     try { localStorage.setItem('lang', lang); } catch (e) {}
   }
-  let lang = 'fr';
-  try { lang = localStorage.getItem('lang') || 'fr'; } catch (e) {}
+  let lang = (navigator.language || 'fr').toLowerCase().startsWith('fr') ? 'fr' : 'en';
+  try { lang = localStorage.getItem('lang') || lang; } catch (e) {}
   $$('[data-split]:not([data-en])').forEach(split);
   applyLang(lang, true);
 
   const curtain = $('.curtain');
-  $('.lang').addEventListener('click', () => {
-    lang = lang === 'fr' ? 'en' : 'fr';
+  $$('.lang button').forEach((btn) => btn.addEventListener('click', () => {
+    if (btn.dataset.l === lang) return;
+    lang = btn.dataset.l;
     if (reduce) { applyLang(lang); ScrollTrigger.refresh(); return; }
     gsap.timeline()
       .set(curtain, { transformOrigin: 'bottom' })
@@ -69,7 +70,7 @@
       .add(() => { applyLang(lang); ScrollTrigger.refresh(); })
       .set(curtain, { transformOrigin: 'top' })
       .to(curtain, { scaleY: 0, duration: 0.6, ease: 'power4.inOut' }, '+=0.05');
-  });
+  }));
 
   /* ---------- smooth scroll ---------- */
   let lenis = null;
@@ -225,6 +226,38 @@
     /* contact rises */
     gsap.from('.contact__mail, .contact__links', { y: 50, opacity: 0, duration: 1.2, ease: 'expo.out', stagger: 0.12, scrollTrigger: { trigger: '.contact', start: 'top 55%' } });
   }
+
+  /* ---------- education tabs ---------- */
+  const tabs = $$('.edu__tab'), panels = $$('.edu__panel');
+  function showPanel(id, animate) {
+    tabs.forEach((t) => { const on = t.dataset.tab === id; t.classList.toggle('is-on', on); t.setAttribute('aria-selected', on); });
+    const next = panels.find((p) => p.dataset.panel === id);
+    const cur = panels.find((p) => p.classList.contains('is-on'));
+    if (next === cur) return;
+    const enter = () => {
+      panels.forEach((p) => p.classList.toggle('is-on', p === next));
+      if (animate) {
+        gsap.fromTo(next, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.7, ease: 'expo.out', clearProps: 'transform' });
+        gsap.fromTo($$('[data-a]', next), { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.8, stagger: 0.06, ease: 'expo.out', delay: 0.05, clearProps: 'transform' });
+        gsap.fromTo($$('.lg--xl', next), { scale: 0.6, rotate: -14 }, { scale: 1, rotate: 0, duration: 1, ease: 'elastic.out(1,0.6)' });
+        gsap.fromTo($$('.edu__group li', next), { opacity: 0, x: -14 }, { opacity: 1, x: 0, duration: 0.5, stagger: 0.025, ease: 'power3.out', delay: 0.2, clearProps: 'transform' });
+      }
+      ScrollTrigger.refresh();
+    };
+    if (animate && cur) gsap.to(cur, { opacity: 0, y: -16, duration: 0.22, ease: 'power2.in', onComplete: enter });
+    else enter();
+  }
+  const tabBar = $('.edu__tabs');
+  tabs.forEach((t) => t.addEventListener('click', () => {
+    showPanel(t.dataset.tab, !reduce);
+    if (tabBar.scrollWidth > tabBar.clientWidth) tabBar.scrollTo({ left: t.offsetLeft - tabBar.offsetLeft - 20, behavior: reduce ? 'auto' : 'smooth' });
+  }));
+  /* glow that follows the pointer on panels and finance cards */
+  $$('.edu__panel, .fin').forEach((el) => el.addEventListener('pointermove', (e) => {
+    const r = el.getBoundingClientRect();
+    el.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+    el.style.setProperty('--my', (e.clientY - r.top) + 'px');
+  }, { passive: true }));
 
   /* ---------- lab filters ---------- */
   const rows = $$('.row');
